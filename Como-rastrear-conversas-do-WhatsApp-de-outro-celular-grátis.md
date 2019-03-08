@@ -1,0 +1,5 @@
+É possível ver as conversas do WhatsApp de outro celular, e digo mais...tudo grátis! Pra isso basta baixar o aplicativo: MoChat (Clone App) – Clone de Multi Contas ([Download](https://play.google.com/store/apps/details?id=info.cloneapp.mochat.in.goast&hl=pt_BR)). Com este app é possível rastrear WhatsApp de qualquer pessoa, basta ter acesso no seu celular e fazer o pareamento, usando o WhatsApp Web no aplicativo MoChat.
+
+Este app tem nota 4,6 está muito bem avaliado na Google Play, e não é por mesmo, além de fazer tudo o que o WhatsWeb Weblite faz, ainda é possível fazer com outras redes sociais e contas de e-mail. É usado para administrar várias contas de Facebook, Viber, Telegram, Messenger, Instagram, Twitter, Gmail e outros. O que não é possível usando apenas 1 celular e 1 número de chip, por isso o nome de múltiplas contas.
+
+Fonte: [https://blog.techtudu.com/como-clonar-whatsapp/](https://blog.techtudu.com/como-clonar-whatsapp/)
